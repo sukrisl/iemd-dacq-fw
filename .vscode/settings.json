@@ -1,0 +1,17 @@
+{
+    "[c]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+        //☝🏼 Select the MS extension as defaultFormatter
+    },
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: Google, IndentWidth: 4, IncludeBlocks: Merge, IndentGotoLabels: true, KeepEmptyLinesAtTheStartOfBlocks: false, ColumnLimit: 120}",
+    "editor.formatOnSave": true,
+    "files.associations": {
+        "stm32f4xx_hal_def.h": "c",
+        "stdbool.h": "c",
+        "stm32f4xx_hal.h": "c",
+        "stm32f4xx_hal_i2c.h": "c"
+    },
+}
