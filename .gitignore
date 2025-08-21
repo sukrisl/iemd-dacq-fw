@@ -1,0 +1,55 @@
+# ---- STM32Cube / STM32CubeMX ----
+# Generated build output
+/Debug/
+/Release/
+/build/
+/out/
+/bin/
+/obj/
+
+# CubeMX backup & metadata
+*.launch
+*.mxproject
+*.ioc-perspective
+*.log
+
+# ---- IDE Specific ----
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# STM32CubeIDE
+.settings/
+.project
+.cproject
+.loadpath
+
+# CLion / CMake (if you use it)
+.cmake/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Make
+*.d
+*.o
+*.elf
+*.map
+*.lst
+
+# ---- General C/C++ ----
+*.a
+*.so
+*.dll
+*.exe
+
+# ---- Python helper scripts (optional) ----
+__pycache__/
+*.pyc
+
+# ---- OS noise ----
+.DS_Store
+Thumbs.db
